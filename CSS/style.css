@@ -1,0 +1,1142 @@
+* {
+  box-sizing: border-box;
+}
+*::selection {
+  background-color: var(--main-color);
+  color: #000;
+}
+body {
+  font-family: "Chakra Petch", sans-serif;
+}
+html:root {
+  --main-color: #cbfe1c;
+  --font-family: "Days One", sans-serif;
+}
+/* =================Global====================== */
+/* nav-bar */
+#nav-bar .nav-bar {
+  background-color: #0b0e13;
+}
+#nav-bar .nav-bar .sign-btn {
+  background-color: var(--main-color);
+  border: 0;
+  position: relative;
+}
+#nav-bar .nav-bar .sign-btn::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #0000, #fff6, #0000);
+  position: absolute;
+  top: 0;
+  left: -100%;
+  transition: all 0.6s;
+}
+#nav-bar .nav-bar .sign-btn:hover::before {
+  left: 100%;
+}
+#nav-bar .nav-bar a {
+  color: #fff;
+  transition: all 0.3s;
+}
+#nav-bar .nav-bar a:hover {
+  color: var(--main-color);
+}
+
+/* =================================================== */
+/* start home-section */
+#home-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
+    url(../images/drive-download-20251031T091241Z-1-001/hero-bg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #fff;
+  background-attachment: fixed;
+}
+
+#home-section button {
+  position: relative;
+  overflow: hidden;
+}
+#home-section button::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #0000, #fff6, #0000);
+  position: absolute;
+  top: 0;
+  left: -100%;
+  transition: all 0.6s;
+}
+#home-section button:hover::before {
+  left: 100%;
+}
+#home-section .intro-container .right-intro .inner .intro-image {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/hero-img.png);
+  width: 100%;
+  height: 400px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#home-section .intro-container h1 {
+  font-weight: 700;
+  font-size: 60px;
+  font-family: var(--font-family);
+}
+#home-section .intro-container .left-intro .inner p {
+  color: #bbbfc5;
+}
+#home-section .intro-container .left-intro .inner .lime-btn {
+  background-color: var(--main-color);
+  font-weight: 700;
+  font-size: 16px;
+  color: #111513;
+}
+#home-section .intro-container .left-intro .inner .light-btn {
+  border: 2px solid var(--main-color);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--main-color);
+  transition: all 0.2s;
+}
+#home-section .intro-container .left-intro .inner .light-btn:hover {
+  background-color: var(--main-color);
+  color: #111513;
+}
+#home-section .intro-container .right-intro .inner {
+  border: 4px solid var(--main-color);
+}
+#home-section .intro-container .right-intro .inner .label-image {
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  background-color: #0b0e13;
+}
+#home-section .intro-container .right-intro .inner .label-image span {
+  font-size: 12px;
+  color: #bbbfc5;
+}
+#home-section .intro-container .right-intro .inner .label-image p {
+  font-weight: 700;
+  font-size: 20px;
+}
+#home-section .intro-container span {
+  font-weight: 700;
+  font-size: 60px;
+  color: var(--main-color);
+}
+/* end home-section */
+/* =============================================================== */
+/* start games-section */
+#games-section {
+  background-color: #0b0e13;
+}
+#games-section .games-title {
+  font-weight: 700;
+}
+#games-section h2 {
+  color: #fff;
+  font-family: var(--font-family);
+  font-size: 3rem;
+}
+#games-section span {
+  font-size: 1rem;
+  color: var(--main-color);
+  letter-spacing: 4px;
+}
+#games-section .games-container .first-image .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-1.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .first-image .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .first-image .inner .img .image-para {
+  transform: translateY(50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .first-image .inner .img:hover .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .first-image .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .first-image .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .first-image .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .first-image .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .first-image-two .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-4.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .first-image-two .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .first-image-two .inner .img .image-para {
+  transform: translateY(50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .first-image-two .inner .img:hover .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .first-image-two .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .first-image-two .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .first-image-two .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .first-image-two .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .first-image-three .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-7.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .first-image-three .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .first-image-three .inner .img .image-para {
+  transform: translateY(50px);
+  transition: all 0.3s;
+}
+#games-section
+  .games-container
+  .first-image-three
+  .inner
+  .img:hover
+  .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .first-image-three .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .first-image-three .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .first-image-three .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .first-image-three .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .second-image .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .second-image .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .second-image .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .second-image .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-2.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .second-image .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .second-image .inner .img .image-para {
+  transform: translateY(50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .second-image .inner .img:hover .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .second-image .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .second-image-two .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .second-image-two .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .second-image-two .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .second-image-two .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-5.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .second-image-two .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .second-image-two .inner .img .image-para {
+  transform: translateY(50px);
+  transition: all 0.3s;
+}
+#games-section
+  .games-container
+  .second-image-two
+  .inner
+  .img:hover
+  .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .second-image-two .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .second-image-three .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .second-image-three .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .second-image-three .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .second-image-three .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-8.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .second-image-three .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .second-image-three .inner .img .image-para {
+  transform: translateY(50px);
+  transition: all 0.3s;
+}
+#games-section
+  .games-container
+  .second-image-three
+  .inner
+  .img:hover
+  .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .second-image-three .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .third-image .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-3.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .third-image .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .third-image .inner .img .image-para {
+  transform: translateY(70px);
+  transition: all 0.3s;
+}
+#games-section .games-container .third-image .inner .img:hover .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .third-image .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .third-image .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .third-image .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .third-image .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .third-image-two .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-6.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .third-image-two .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .third-image-two .inner .img .image-para {
+  transform: translateY(70px);
+  transition: all 0.3s;
+}
+#games-section .games-container .third-image-two .inner .img:hover .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .third-image-two .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .third-image-two .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .third-image-two .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .third-image-two .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .third-image-three .inner .img {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/latest-games-9.png);
+  width: 100%;
+  height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: all 0.3s;
+  position: relative;
+}
+#games-section .games-container .third-image-three .inner .img .image-para {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-weight: 700;
+  font-size: 18px;
+}
+#games-section .games-container .third-image-three .inner .img .image-para {
+  transform: translateY(70px);
+  transition: all 0.3s;
+}
+#games-section
+  .games-container
+  .third-image-three
+  .inner
+  .img:hover
+  .image-para {
+  transform: translateY(0);
+}
+#games-section .games-container .third-image-three .inner .img:hover {
+  border: 2px solid var(--main-color);
+  cursor: pointer;
+  box-shadow: 0 -50px 30px var(--main-color) inset;
+}
+#games-section .games-container .third-image-three .inner .img:hover .labels {
+  transform: translateY(0);
+}
+#games-section .games-container .third-image-three .inner .img .labels span {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+#games-section .games-container .third-image-three .inner .img .labels {
+  transform: translateY(-50px);
+  transition: all 0.3s;
+}
+#games-section .games-container .slider-btn .view-btn {
+  border: 2px solid var(--main-color);
+  color: var(--main-color);
+  font-size: 18px;
+  font-weight: 700;
+  transition: all 0.3s;
+}
+#games-section .games-container .slider-btn .view-btn:hover {
+  color: #000;
+  background-color: var(--main-color) !important;
+}
+#games-section .games-container .slider-btn i {
+  transition: all 0.3s;
+}
+#games-section .games-container .slider-btn button:hover i {
+  color: var(--main-color) !important;
+}
+#games-section .games-container .slider-btn button {
+  transition: all 0.3s;
+}
+#games-section .games-container .slider-btn button:hover {
+  border-color: var(--main-color) !important;
+}
+/* end games-section */
+/* ====================================================== */
+/*start what we do section */
+#what-we-do {
+  background-color: #0b0e13;
+  position: relative;
+}
+#what-we-do::after {
+  content: "";
+  background: radial-gradient(
+    var(--main-color),
+    var(--main-color) 30%,
+    rgba(0, 0, 0, 0.6) 80%
+  );
+  width: 600px;
+  height: 2px;
+  position: absolute;
+  bottom: 20px;
+  left: 350px;
+  box-shadow: 0 0 10px var(--main-color);
+}
+#what-we-do .cards-title span {
+  color: var(--main-color);
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 4px;
+  position: relative;
+}
+#what-we-do .cards-title h2 {
+  font-weight: 700;
+  font-size: 48px;
+  font-family: var(--font-family);
+}
+#what-we-do .cards-title p {
+  font-weight: 700;
+  font-size: 48px;
+}
+#what-we-do .cards-title p span {
+  font-weight: 700;
+  font-size: 48px;
+  letter-spacing: 0;
+}
+#what-we-do .card-item .inner {
+  background-color: #1a1a1a;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+#what-we-do .card-item .inner::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  border-top: solid var(--main-color);
+  border-left: solid var(--main-color);
+  border-bottom: transparent;
+  border-right: transparent;
+  transform: translate(-50px, -50px);
+  transition: all 0.3s;
+}
+#what-we-do .card-item .inner::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  border-bottom: solid var(--main-color);
+  border-right: solid var(--main-color);
+  border-top: transparent;
+  border-left: transparent;
+  transform: translate(50px, 50px);
+  transition: all 0.3s;
+}
+#what-we-do .card-item .inner:hover::before {
+  transform: translate(0, 0);
+}
+#what-we-do .card-item .inner:hover::after {
+  transform: translate(0, 0);
+}
+#what-we-do .card-item .inner:hover .icon {
+  background-color: var(--main-color);
+}
+#what-we-do .card-item .inner:hover i {
+  color: #000 !important;
+}
+#what-we-do .card-item .inner .icon i {
+  color: var(--main-color);
+  transition: all 0.3s;
+}
+#what-we-do .card-item .inner .icon {
+  background-color: #1e2939;
+  width: fit-content;
+  transition: all 0.3s;
+}
+#what-we-do .card-item .inner h3 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+}
+#what-we-do .card-item .inner-spec {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/what-we-do-1.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+}
+#what-we-do .card-item .inner-spec2 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/what-we-do-2.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+}
+#animation {
+  background-color: #0b0e13;
+}
+#animation .cards {
+  background: radial-gradient(
+    var(--main-color),
+    var(--main-color) 20%,
+    #0b0e13 80%
+  );
+}
+#animation .top-cards {
+  animation-name: move-right;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation-fill-mode: both;
+  animation-timing-function: linear;
+}
+@keyframes move-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+#animation .bottom-cards {
+  animation-name: move-left;
+  animation-duration: 15s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+@keyframes move-left {
+  0% {
+    transform: translateX(50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+/*end what we do section */
+/* ======================================================================= */
+/* start team-section */
+#team-section {
+  background-color: #0b0e13;
+}
+#team-section .team-title span {
+  color: var(--main-color);
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 3px;
+}
+#team-section .team-title h2 {
+  font-weight: 700;
+  font-size: 48px;
+  font-family: var(--font-family);
+}
+#team-section .team-title p {
+  font-weight: 500;
+  color: #9097a4;
+}
+#team-section .member .inner .pic {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-1.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+#team-section .member .inner .pic:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner .pic2:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic2::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner .pic3:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic3::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner .pic4:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic4::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner .pic5:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic5::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner .pic6:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic6::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner .pic7:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic7::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner .pic8:hover::after {
+  top: -100%;
+}
+#team-section .member .inner .pic8::after {
+  content: "";
+  backdrop-filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  transition: all 0.7s;
+}
+#team-section .member .inner h3 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+}
+#team-section .member .inner .data {
+  line-height: 3px;
+}
+#team-section .member .inner:hover {
+  cursor: pointer;
+}
+#team-section .member .inner .para {
+  color: var(--main-color);
+  font-weight: 400;
+  font-size: 14px;
+}
+#team-section .member .inner .para2 {
+  font-weight: 400;
+  font-size: 12px;
+  color: #9097a4;
+}
+#team-section .member .inner .pic2 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-2.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+#team-section .member .inner .pic3 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-3.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+#team-section .member .inner .pic4 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-4.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+#team-section .member .inner .pic5 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-5.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+#team-section .member .inner .pic6 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-6.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+#team-section .member .inner .pic7 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-7.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+#team-section .member .inner .pic8 {
+  background-image: url(../images/drive-download-20251031T091241Z-1-001/avatar-8.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+/* end team-section */
+/* ======================================================================= */
+/* start contact-section */
+#contact-section {
+  background-color: #0e141f;
+}
+#contact-section .contact-title h2 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 48px;
+}
+#contact-section .contact-title span {
+  color: var(--main-color);
+  font-weight: 700;
+  font-size: 16px;
+}
+#contact-section .contact-title p {
+  font-weight: 500;
+  color: #9097a4;
+  font-size: 20px;
+}
+#contact-section .left-contact .first {
+  background-color: #1e2939;
+}
+#contact-section .left-contact .second {
+  background-color: #1e2939;
+}
+#contact-section .left-contact .third {
+  background-color: #1e2939;
+}
+#contact-section .left-contact .fourth {
+  background-color: #1e2939;
+}
+#contact-section .left-contact .first h3 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+}
+#contact-section .left-contact .second h3 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+}
+#contact-section .left-contact .third h3 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 20px;
+}
+#contact-section .left-contact .first p {
+  color: #9097a4;
+}
+#contact-section .left-contact .first .icon {
+  background-color: var(--main-color);
+}
+#contact-section .left-contact .second p {
+  color: #9097a4;
+}
+#contact-section .left-contact .second .icon {
+  background-color: var(--main-color);
+}
+#contact-section .left-contact .third p {
+  color: #9097a4;
+}
+#contact-section .left-contact .third .icon {
+  background-color: var(--main-color);
+}
+#contact-section .left-contact .fourth h3 {
+  font-weight: 700;
+  font-size: 24px;
+  font-family: var(--font-family);
+}
+#contact-section .left-contact .fourth {
+  background: linear-gradient(to right, var(--main-color), #26e171);
+}
+#contact-section .left-contact .fourth .content div i {
+  color: var(--main-color);
+}
+#contact-section .left-contact .fourth .content .icons > div {
+  background-color: #000;
+  margin: 5px;
+  transition: all 0.3s;
+}
+#contact-section .left-contact .fourth .content .icons > div:hover {
+  background-color: #263b20;
+  cursor: pointer;
+}
+#contact-section .right-contact {
+  background-color: #1e2939;
+}
+#contact-section .right-contact h3 {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 24px;
+}
+#contact-section .right-contact input {
+  background-color: #364153;
+  border: 1px solid gray;
+  font-weight: 400;
+  font-size: 16px;
+  color: #838a94;
+}
+#contact-section .right-contact form input:focus {
+  outline: 2px solid var(--main-color);
+}
+#contact-section .right-contact form select:focus {
+  outline: 2px solid var(--main-color);
+}
+#contact-section .right-contact form textarea:focus {
+  outline: 2px solid var(--main-color);
+}
+#contact-section .right-contact form button {
+  background-color: var(--main-color);
+  font-weight: 700;
+  font-size: 18px;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.3s;
+}
+#contact-section .right-contact form button:hover {
+  background-color: #A8D321;
+}
+#contact-section .right-contact form button:hover::before {
+  left: 100%;
+}
+#contact-section .right-contact form button::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #0000, #fff6, #0000);
+  position: absolute;
+  top: 0;
+  left: -100%;
+  transition: all 0.6s;
+}
+#contact-section .right-contact form  .num {
+  color: var(--main-color);
+
+}
+#contact-section .right-contact .form {
+  background-color: #364153;
+  border: 1px solid gray;
+  font-weight: 400;
+  font-size: 16px;
+  color: #838a94;
+}
+#contact-section .right-contact form textarea {
+  background-color: #364153;
+}
+/* end contact-section */
+/* ======================================================================= */
+/* start footer */
+#footer .first-column a{
+  font-weight: 700;
+  font-size: 20px;
+}
+#footer .first-column i{
+  color: #747A84;
+}
+#footer .first-column p{
+  color: #747A84;
+}
+#footer .second-column h4{
+  font-family: var(--font-family);
+  font-family: 700;
+  font-size: 20px;
+}
+#footer .third-column h4{
+  font-family: var(--font-family);
+  font-family: 700;
+  font-size: 20px;
+}
+#footer .fourth-column h4{
+  font-family: var(--font-family);
+  font-family: 700;
+  font-size: 20px;
+}
+#footer .second-column ul{
+  color:#747A84 ;
+}
+#footer .third-column ul{
+  color:#747A84 ;
+}
+#footer .third-column ul li{
+  transition: all 0.3s;
+    margin-bottom: 10px;
+}
+#footer .second-column ul li{
+  transition: all 0.3s;
+    margin-bottom: 10px;
+}
+#footer .fourth-column ul li{
+  transition: all 0.3s;
+  margin-bottom: 10px;
+}
+#footer .third-column ul li:hover{
+  color: var(--main-color);
+  cursor: pointer;
+}
+#footer .second-column ul li:hover{
+  color: var(--main-color);
+  cursor: pointer;
+}
+#footer .fourth-column ul li:hover{
+  color: var(--main-color);
+  cursor: pointer;
+}
+#footer .fourth-column ul{
+  color:#747A84 ;
+}
+.footer-last a:hover{
+  color: var(--main-color);
+}
+.footer-last a{
+ transition: all 0.3s;
+}
+/* end footer */
+/* ======================================================================= */
